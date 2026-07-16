@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <!-- Background circle with warm cream tone -->
+  <circle cx="256" cy="256" r="240" fill="#F8F6F1" stroke="#0F5132" stroke-width="8"/>
+  
+  <!-- Mosque Dome Silhouette - Islamic Green -->
+  <path d="M256,120 C190,120 160,200 160,280 L352,280 C352,200 322,120 256,120 Z" fill="#0F5132"/>
+  
+  <!-- Dome spire/crescent - Gold -->
+  <path d="M256,70 L256,120" stroke="#D4AF37" stroke-width="6"/>
+  <circle cx="256" cy="65" r="8" fill="#D4AF37"/>
+  <path d="M251,50 C262,50 268,58 268,65 C268,72 262,80 251,80 C258,78 261,72 261,65 C261,58 258,52 251,50 Z" fill="#D4AF37"/>
+
+  <!-- Left Minaret -->
+  <rect x="110" y="220" width="24" height="120" fill="#0A3D24" rx="4"/>
+  <path d="M122,180 L110,220 L134,220 Z" fill="#D4AF37"/>
+  <circle cx="122" cy="172" r="4" fill="#D4AF37"/>
+
+  <!-- Right Minaret -->
+  <rect x="378" y="220" width="24" height="120" fill="#0A3D24" rx="4"/>
+  <path d="M390,180 L378,220 L402,220 Z" fill="#D4AF37"/>
+  <circle cx="390" cy="172" r="4" fill="#D4AF37"/>
+
+  <!-- Mosque Base / Arch Entry -->
+  <rect x="140" y="280" width="232" height="80" fill="#0F5132" rx="4"/>
+  
+  <!-- Main Entrance Gate (Arched Door) -->
+  <path d="M256,360 L216,360 L216,310 C216,285 296,285 296,310 L296,360 Z" fill="#D4AF37"/>
+  <path d="M256,360 L256,290" stroke="#0F5132" stroke-width="2"/>
+
+  <!-- Decorative gold stars -->
+  <polygon points="256,160 259,170 270,170 261,176 265,186 256,180 247,186 251,176 242,170 253,170" fill="#D4AF37"/>
+</svg>
