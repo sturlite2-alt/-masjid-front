@@ -3,7 +3,7 @@
 import React, { useState, useEffect, useRef } from 'react';
 import Link from 'next/link';
 import { ArrowLeft, Mail, Phone, MapPin, Calendar, Clock, Sun, Moon } from 'lucide-react';
-import axios from 'axios';
+import { api } from '../../utils/api';
 import dynamic from 'next/dynamic';
 
 const PwaInstallHandler = dynamic(() => import('../../components/PwaInstallHandler'), { ssr: false });
@@ -60,8 +60,8 @@ export default function ArabicClassesPage() {
     const fetchData = async () => {
       try {
         const [classesRes, contactRes] = await Promise.all([
-          axios.get('http://localhost:5000/api/classes'),
-          axios.get('http://localhost:5000/api/contact')
+          api.get('/classes'),
+          api.get('/contact')
         ]);
         setClasses(classesRes.data);
         setContact(contactRes.data);
