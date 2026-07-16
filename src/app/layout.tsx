@@ -27,6 +27,10 @@ export const metadata: Metadata = {
   title: "Masjid-e-Firdouse | Live Prayer Timings",
   description: "Modern, premium, mobile-first Islamic prayer timings, live countdown, daily hadith, and announcements portal for Masjid-e-Firdouse.",
   manifest: "/manifest.json",
+  icons: {
+    icon: "/images/mosque_icon.svg",
+    apple: "/images/mosque_icon.svg",
+  },
   appleWebApp: {
     capable: true,
     statusBarStyle: "default",
